@@ -1,0 +1,23 @@
+# API & Web
+fastapi
+uvicorn[standard]
+pydantic[email]
+httpx
+python-dotenv
+
+# Database
+sqlalchemy[asyncio]
+asyncpg
+
+# Cache & Messaging
+redis
+kafka-python
+
+# NLP & ML
+transformers
+torch
+datasets
+scikit-learn
+
+# ML Ops
+mlflow
